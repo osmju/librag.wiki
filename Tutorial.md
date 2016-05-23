@@ -22,3 +22,7 @@ Possible rules are:
 Rules starting with the _kemeny_ prefix will first apply a single aggregation using the mean, median, 
 min or borda rules (suffix), and will next apply the local-Kemenization step to produce a refined 
 aggregation.
+
+Using an "xml" aggregator, the option variable must correspond to the path of the XML rules file.
+Examples of XML files performing respectively single and hierarchical aggregations can be found in the
+folder _librag/xml_.
