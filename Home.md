@@ -12,6 +12,8 @@ The library implements the following aggregation rules:
 * minimum rule
 * median rule
 
+LibRAG can be process single aggregations, or hierarchical rank aggregations. One can for example aggregated several lists together, than take the aggregated list as a new input ranking for another aggregation. This basically corresponds to set weights to the input rankings. The hierarchy of aggregation rules must be set up in an XML file, which allows one to easily change the aggregation rules without touching the code.
+
 In addition, the library implements an optimization step called **local Kemenization**.
 After several ordered rankings have been aggregated using one of the aforementioned rules, one can apply an optimization step (local Kemenization) to further improve the the ranking. An aggregated list is said to be _locally Kemeny optimal_ if there are no pairwise swaps of items in the list that will reduce the sum of Kendall Tau distances between each input ranking and the final aggregation (aggregated Kendall Tau measure). The [Kendall Tau distance](https://en.wikipedia.org/wiki/Kendall_tau_distance) measures the degree to which one list agrees with another. 
 
