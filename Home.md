@@ -13,4 +13,6 @@ The library implements the following aggregation rules:
 * median rule
 
 In addition, the library implements an optimization step called **local Kemenization**.
-After several ordered rankings have been aggregated using one of the aforementioned rules, one can apply an optimization step (local Kemenization) to further improve the the ranking. An aggregated list is said to be _locally Kemeny optimal_ if there are no pairwise swaps of items in the list that will reduce the sum of Kendall Tau distances between each input ranking and the final aggregation. The [Kendall Tau distance](https://en.wikipedia.org/wiki/Kendall_tau_distance) measures the degree to which one list agrees with another. 
+After several ordered rankings have been aggregated using one of the aforementioned rules, one can apply an optimization step (local Kemenization) to further improve the the ranking. An aggregated list is said to be _locally Kemeny optimal_ if there are no pairwise swaps of items in the list that will reduce the sum of Kendall Tau distances between each input ranking and the final aggregation (aggregated Kendall Tau measure). The [Kendall Tau distance](https://en.wikipedia.org/wiki/Kendall_tau_distance) measures the degree to which one list agrees with another. 
+
+Based on this distance measure between rankings, the local Kemenization procedure considers each pair of adjacent tracks in the aggregated list, and verifies whether a swap will improve the aggregated Kendall Tau measure. Please refer to the linked publication for more details.
