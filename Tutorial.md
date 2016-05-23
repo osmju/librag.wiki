@@ -7,3 +7,18 @@ In both modes, the main object is an object of type `rag::Aggregator<T>`. An Agg
 The `"type"` variable is an `std::string` variable and can take only two values: 
 * `list`: single aggregation manually configured in the code.
 * `xml`: xml aggregation (potentially hierarchical).
+
+Using a "list" aggregator, the option variable must take the name of the aggregation rule as a std::string.
+Possible rules are:
+* mean
+* median
+* borda
+* min
+* kemeny-mean
+* kemeny-median
+* kemeny-min
+* kemeny-borda
+
+Rules starting with the _kemeny_ prefix will first apply a single aggregation using the mean, median, 
+min or borda rules (suffix), and will next apply the local-Kemenization step to produce a refined 
+aggregation.
