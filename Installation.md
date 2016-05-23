@@ -9,7 +9,7 @@ LibRAG needs the following packages to be installed in order to be compiled.
 * g++ compiler
 
 ### Build
-To build LibRAG, go to the _build_ directory, open a terminal and enter the following lines:
+To build LibRAG, go to the _build_ directory (create it if it does not exist yet), open a terminal and enter the following lines:
 
 `cmake -DCMAKE_BUILD_TYPE=Release -DINSTALL_PATH_INCLUDE=<path to include files> -DINSTALL_PATH_LIB=<path to .so or.dylib file> ..`
 
