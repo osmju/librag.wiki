@@ -27,3 +27,13 @@ Using an "xml" aggregator, the option variable must correspond to the path of th
 Examples of XML files performing respectively single and hierarchical aggregations can be found in the
 folder _librag/xml_.
 An XML rule bloc must start with the line `<rule type="mean"> ... </rule>` for a mean rule.
+The type field must take one of the possible rules listed above.
+
+Once an Aggregator object is created, we need to give it some input lists of values that we want to 
+aggregate. An Aggregator takes `rag::Aggregator<T>::RList*` objects as an input. This is basically a
+simple vector to which values can be added using the standard `push_back` method.
+
+Once the input ranking are filled with data, one must add them to the aggregator using the method
+`rag::Aggregator<T>::add_ranking(RList*)`.
+
+Next, start the aggregation using the `rag::Aggregator<T>::run()` method.
