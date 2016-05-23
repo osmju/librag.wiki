@@ -30,13 +30,13 @@ folder _librag/xml_.
 For example, to perform a hierarchical aggregation of 3 input ranking, an XML rules file could be the 
 following:
 
-`<?xml version="1.0" encoding="utf-8" ?>`
-`<rule type="kemeny-min">`
-
-`  <rule type="mean">`
-`    <list>0</list>`
-`    <list>1</list>`
-`  </rule>`
-
-` <list>2</list>`
-`</rule>`
+> <?xml version="1.0" encoding="utf-8" ?>
+> <rule type="kemeny-min">
+>
+>  <rule type="mean">
+>    <list>0</list>
+>    <list>1</list>    
+>  </rule>
+>
+>  <list>2</list>   
+></rule>
