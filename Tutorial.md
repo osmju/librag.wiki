@@ -26,17 +26,4 @@ aggregation.
 Using an "xml" aggregator, the option variable must correspond to the path of the XML rules file.
 Examples of XML files performing respectively single and hierarchical aggregations can be found in the
 folder _librag/xml_.
-
-For example, to perform a hierarchical aggregation of 3 input ranking, an XML rules file could be the 
-following:
-
-> <?xml version="1.0" encoding="utf-8" ?>
-> <rule type="kemeny-min">
->
->  <rule type="mean">
->    <list>0</list>
->    <list>1</list>    
->  </rule>
->
->  <list>2</list>   
-></rule>
+An XML rule bloc must start with the line `<rule type="mean"> ... </rule>` for a mean rule.
