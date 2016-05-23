@@ -37,3 +37,10 @@ Once the input ranking are filled with data, one must add them to the aggregator
 `rag::Aggregator<T>::add_ranking(RList*)`.
 
 Next, start the aggregation using the `rag::Aggregator<T>::run()` method.
+
+Finally, the final ranking is obtained through the `rag::Aggregator<T>::get_result()` method. That method
+return a smart pointer to an RList object. The returned type is `RList_ptr`. You should use it as a 
+normal pointer. There is no need to delete it at the end of the program.
+
+Commented examples of C++ code for single and xml aggregations can be found respectively in the paths
+`src_mains/example_single.cpp` and `src_mains/example_xml.cpp`.
