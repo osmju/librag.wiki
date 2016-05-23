@@ -21,3 +21,5 @@ Based on this distance measure between rankings, the local Kemenization procedur
 * C. Dwork, R. Kumar, M. Naor and D. Sivakumar. "Rank aggregation methods for the Web". In _Proceedings of the 10th international conference on World Wide Web_, pages 613-622, 2001.
 
 * C. Dwork, R. Kumar, M. Naor and D. Sivakumar. "Rank Aggregation Revisited". _Systems Research_, 13(2):86-93, 2001.
+
+* A. Langville and C. Meyer. _The Science of Rating and Ranking - Who's #1 ?_ Princeton University Press, 2012.
