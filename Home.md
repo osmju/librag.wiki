@@ -1,7 +1,5 @@
 # Lib Rank AggreGation (RAG) 0.1
 
-**_Note: This repository is a work in progress. Code and final documentation will be available in the next couple of weeks._**
-
 LibRAG is a simple C++ library implementing several rank aggregation rules. It was designed and used to compute results for the following publication: 
 
 [Julien Osmalskyj, Marc Van Droogenbroeck and Jean-Jacques Embrechts. "Enhancing Cover Song Identification with Hierarchical Rank Aggregation". In _17th International Society for Music Information Retrieval conference_, 2016, New-York, USA (to be published)](http://hdl.handle.net/2268/196764)
